@@ -1,0 +1,92 @@
+{
+  "option.bear": {
+    "src": "/options/bear.webp",
+    "width": 255,
+    "height": 275
+  },
+  "option.bear.10": {
+    "src": "/options/bear-1.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.bear.11": {
+    "src": "/options/bear-2.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.fox": {
+    "src": "/options/fox.webp",
+    "width": 255,
+    "height": 275
+  },
+  "option.fox.20": {
+    "src": "/options/fox-1.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.fox.21": {
+    "src": "/options/fox-2.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.moose": {
+    "src": "/options/moose.webp",
+    "width": 255,
+    "height": 275
+  },
+  "option.moose.30": {
+    "src": "/options/moose-1.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.moose.31": {
+    "src": "/options/moose-2.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.orca": {
+    "src": "/options/orca.webp",
+    "width": 255,
+    "height": 274
+  },
+  "option.orca.40": {
+    "src": "/options/orca-1.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.orca.41": {
+    "src": "/options/orca-2.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.puffin": {
+    "src": "/options/puffin.webp",
+    "width": 255,
+    "height": 275
+  },
+  "option.puffin.50": {
+    "src": "/options/puffin-1.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.puffin.51": {
+    "src": "/options/puffin-2.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.walrus": {
+    "src": "/options/walrus.webp",
+    "width": 255,
+    "height": 275
+  },
+  "option.walrus.60": {
+    "src": "/options/walrus-1.webp",
+    "width": 700,
+    "height": 500
+  },
+  "option.walrus.61": {
+    "src": "/options/walrus-2.webp",
+    "width": 700,
+    "height": 500
+  }
+}
